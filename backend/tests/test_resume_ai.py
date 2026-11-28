@@ -58,7 +58,7 @@ def test_analyze_resume_success(monkeypatch):
 
     call_args = mock_generate.call_args
 
-    assert call_args.kwargs["model"] == "gemini-flash-lite-latest"
+    assert call_args.kwargs["model"] == "gemini-3.5-flash-lite"
     assert "Abir - B.Tech CSE" in call_args.kwargs["contents"]
 
 
